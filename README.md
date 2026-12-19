@@ -21,12 +21,13 @@ xyzBot is made for showcase purposes, it is not made for illegitimate completion
 - Instant Respawn
 - Trajectory Autoclicker
 - Freecam & Lock Menu Exit
-- Custom UI Themes
-and more that I probably forgot
-  
+
 **Visuals**
 - Labels (21+)
 - Hitboxes & Hitborders (a lot of settings included)
+
+**GUI**
+- Custom UI Themes
 
 **Rendering**
 
