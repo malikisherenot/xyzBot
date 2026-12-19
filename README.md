@@ -2,9 +2,9 @@
   <img src="logo.png" alt="xyzBot logo" width="160">
 </p>
 
-# xyzBot v2.1.0
+# xyzBot v2.2.0
 
-A macro bot for [Geometry Dash](https://store.steampowered.com/app/322170/Geometry_Dash/) 2.2081, built with [Geode](https://geode-sdk.org). Your average macrobot but with all your needs :3
+A macro bot for [Geometry Dash](https://store.steampowered.com/app/322170/Geometry_Dash/) 2.2091, built with [Geode](https://geode-sdk.org). Your average macrobot but with all your needs :3
 
 ## Disclaimer
 
@@ -13,28 +13,25 @@ xyzBot is made for showcase purposes, it is not made for illegitimate completion
 ## Features
 
 **Recording and playback**
-- Accurate recording and playback with a macro library, search, merge, a macro editor and autosave
-Three accuracy modes:
+- Basic recording and playback with a lot of cool stuff (listed below!) :D
 
-- **Vanilla**
-- **Input Fixes**
-- **Frame Fixes**
-- **Delta Fixes**
-- a LOT of assist tools <3
-
+**Assist**
+- Click Orbs & Pads
+- Autoclicker & Input Mirror
+- Instant Respawn
+- Trajectory Autoclicker
+- Freecam & Lock Menu Exit
+- Custom UI Themes
+and more that I probably forgot
+  
 **Visuals**
 - Labels (21+)
-- Hitboxes (hitbox trail included)
+- Hitboxes & Hitborders (a lot of settings included)
 
 **Rendering**
 
-- Basic Video rendering
-- Click sounds in rendered videos
-
-**Clickbot**
-
-- Selectable clickpacks
-- Click sounds for macro and live inputs
+- Advanced Video rendering
+- Bulit-in fade-in/out
 
 ## Controls
 
@@ -76,11 +73,9 @@ geode build
 
 ## Reporting bugs
 
-Open an [issue](https://github.com/malikisherenot/xyzBot/issues) with your platform (⁠つ⁠≧⁠▽⁠≦⁠)⁠つ
+Open an [issue](https://github.com/malikisherenot/xyzBot/issues) with your platform
 
-Known issues:
-- Rendering: the video can split into four tiles and move to the bottom left at the end of a render.
-- Playback accuracy can drop slightly with each attempt in the editor. (working on it!)
+Make sure to specify your version & platform!
 
 ## Credits
 
