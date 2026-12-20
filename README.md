@@ -28,6 +28,7 @@ xyzBot is made for showcase purposes, it is not made for illegitimate completion
 
 **GUI**
 - Custom UI Themes
+- Discord Rich Presence 
 
 **Rendering**
 
