@@ -1,4 +1,36 @@
 # Changelog ＼⁠(⁠^⁠o⁠^⁠)⁠／
+## v2.2.0
+- Added Install FFmpeg
+- Android loads the downloaded FFmpeg libraries
+- Added Fade In and Fade Out
+- Added Hide Pause Button
+- The render end message now shows how long the render took and the level length
+- Fixed renders saying Saved when no video file was written, failures now show the reason
+- Fixed the Render Check popup disappearing after Auto Exit, Auto Exit now waits for the render to finish
+- Added Instant Respawn (always on while botting)
+- Added Checkpoint State Fix
+- Added Hitborders
+- Fixed FC not moving with drag and removed its zoom buttons
+- Fixed the "No recording is waiting for a name" error when saving a macro after stopping a recording
+- Removed the platform and status badges from the menu header
+- New renderer, rewritten for xyzBot (settings come from the existing Render options, Audio Preview added)
+- Rendering no longer needs the FFmpeg API mod
+- Android uses the
+FFmpeg built into the mod and Windows loads FFmpeg DLLs from the mod folder
+- Added the FC button to the pause menu to move around the level
+- Fixed macros breaking after pausing and returning to the level
+- Added Safe Mode
+- Added Macrobuff Tint in the editor
+- Recording now saves TPS changes made while recording
+- Added Step Audit (log)
+- Added Capture Game Sound
+- Added GPU color conversion
+- Fixed the render shrinking into the corner
+- Fixed macros not saving
+- Added the built-in Lua editor
+- Added the Animations toggle
+- Re-made the Paper UI
+- 
 ## v2.1.0
 - Linux Support 
 - Added small icons for each tab
