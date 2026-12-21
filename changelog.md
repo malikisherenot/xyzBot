@@ -1,10 +1,9 @@
 # Changelog ＼⁠(⁠^⁠o⁠^⁠)⁠／
 ## v2.2.0
+- Ported to 2.2091
 - Added Install FFmpeg
-- Android loads the downloaded FFmpeg libraries
 - Added Fade In and Fade Out
 - Added Hide Pause Button
-- The render end message now shows how long the render took and the level length
 - Fixed renders saying Saved when no video file was written, failures now show the reason
 - Fixed the Render Check popup disappearing after Auto Exit, Auto Exit now waits for the render to finish
 - Added Instant Respawn (always on while botting)
@@ -30,7 +29,6 @@ FFmpeg built into the mod and Windows loads FFmpeg DLLs from the mod folder
 - Added the built-in Lua editor
 - Added the Animations toggle
 - Re-made the Paper UI
-- 
 ## v2.1.0
 - Linux Support 
 - Added small icons for each tab
